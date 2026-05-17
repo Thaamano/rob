@@ -1,0 +1,6 @@
+{
+  "appId": "com.passtheorybw.app",
+  "appName": "PassTheoryBW",
+  "webDir": "build",
+  "bundledWebRuntime": false
+}
